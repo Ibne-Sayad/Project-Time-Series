@@ -57,6 +57,18 @@ python .\scripts\03_visualization\visualization_3d_pca_tsne_1s_500ms.py
 - `results/05_regression/`
 - `results/06_visualizations/`
 
+## Selected Figures
+
+Small representative plots are included in `reports/figures/` for quick review:
+
+![Subject PCA scatter](reports/figures/subject_pca_scatter.png)
+
+![Feature correlation heatmap](reports/figures/feature_corr_heatmap.png)
+
+![Full-CV random forest confusion matrix](reports/figures/cv_full_cm_both_rf.png)
+
+![Weight regression metrics](reports/figures/d2_reg_weight_metrics_plot.png)
+
 ## Python Dependencies
 
 The scripts use:
